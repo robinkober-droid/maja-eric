@@ -19,6 +19,10 @@ Zwei Teile:
    |---|---|---|---|---|---|
    | *(leer lassen)* | Familie Müller | Liebe Familie Müller, | 2 | ja | Patentante Maja freut sich besonders auf … |
    | | Jonas | Lieber Jonas, | 1 | | |
+   | | Robin & Ronja | Lieber Robin, liebe Ronja, | 2 | | |
+
+   - **Anrede:** immer komplett ausschreiben, bei mehreren Personen alle Namen (`Lieber Robin, liebe Ronja,`).
+   - **Zusatz:** optional, ein ganzer Satz. Er erscheint als eigene Zeile unter der Anrede. Keine Namen hier.
 
 6. **Einladungen → 2. Codes & Links erzeugen.** In der Spalte `Link` steht danach für jeden Haushalt der persönliche Link.
 7. Web-App veröffentlichen: im Apps-Script-Editor **Bereitstellen → Neue Bereitstellung → Typ: Web-App**

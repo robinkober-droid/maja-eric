@@ -115,6 +115,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .names .amp{display:block;font-size:.55em;line-height:1;margin-block:.05em}
 .lead{font-family:var(--f-display);font-size:1.3rem;font-style:italic;color:var(--ink-soft);max-width:32ch;margin-inline:auto;line-height:1.5}
 .personal{font-family:var(--f-display);font-size:1.2rem;max-width:42ch;margin-inline:auto}
+.extra{font-family:var(--f-display);font-style:italic;font-size:1.12rem;color:var(--gold);max-width:36ch;margin-inline:auto;line-height:1.5}
 .datebar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;border-block:1px solid var(--line);padding-block:16px;margin-top:6px}
 .datebar .side{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft)}
 .datebar .day{font-family:var(--f-display);font-size:3.4rem;line-height:1;font-variant-numeric:lining-nums}
@@ -303,6 +304,7 @@ footer .script{font-family:var(--f-script);font-size:2.8rem}
       <h1 class="names">Maja<span class="amp foil">&amp;</span>Eric</h1>
       <p class="personal" id="greeting">Liebe Familie, liebe Freunde,</p>
       <p class="lead">wir sagen Ja und möchten diesen Tag mit den Menschen feiern, die uns am meisten bedeuten.</p>
+      <p class="extra" id="extra" hidden></p>
       <div class="datebar">
         <span class="side" id="dWeekday">Wochentag</span>
         <span class="day foil" id="dDay">··</span>
@@ -564,7 +566,8 @@ function renderGuest(){
   const g = state.guest;
   $("toName").textContent = g ? g.to : "unsere liebsten Gäste";
   $("greeting").textContent = g ? (g.greet || `Liebe ${g.to},`) : "Liebe Familie, liebe Freunde,";
-  if (g && g.extra) $("greeting").textContent += " " + g.extra;
+  $("extra").textContent = g && g.extra ? g.extra : "";
+  $("extra").hidden = !(g && g.extra);
 
   const canAnswer = Boolean(g) || !LIVE;
   $("rsvp").hidden = !canAnswer || !$("thanks").hidden;
