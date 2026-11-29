@@ -41,7 +41,7 @@ Damit ist die Seite live: echte Google-Karte, Gäste werden über den Code gelad
 
 ## Teil 3: GitHub Pages
 
-1. Repo `maja-eric` ist angelegt und befüllt.
+1. Repo `maja-eric` ist angelegt und befüllt, die Web-App-URL ist eingetragen.
 2. Auf GitHub: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 3. Nach 1–2 Minuten ist die Seite erreichbar: `https://robinkober-droid.github.io/maja-eric/`
 
