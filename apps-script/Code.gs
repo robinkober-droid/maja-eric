@@ -6,7 +6,7 @@
  */
 
 // Nach dem Hosting die echte Adresse der Einladung eintragen (mit / am Ende).
-const SITE_URL = 'https://robinkober-droid.github.io/maja-eric/';
+const SITE_URL = 'https:Hochtzeitseinladung-Maja&Eric';
 
 const GUESTS = 'Gäste';
 const RSVP = 'Zusagen';
